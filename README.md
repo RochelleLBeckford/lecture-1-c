@@ -1,6 +1,6 @@
 <!-- & This creates a banner for the ReadMe -->
 <div align="center">
-    <img src="img/maiden-of-the-cherry-blossom-valley-at-sunset.png" alt="Maiden of the Cherry Blossom valley at sunset" width="90%" height="475">
+    <img src="img/maiden-of-the-cherry-blossom-valley-at-sunset.png" alt="Maiden of the Cherry Blossom valley at sunset" width="95%" height="475">
 </div>
 
 # <p align="center">🌸 Building Blocks: C's Foundation of Logic and Loops 🌸</p>
